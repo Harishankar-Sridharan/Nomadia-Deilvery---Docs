@@ -37,6 +37,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Document template** | A Word template used to generate documents, such as route sheets, stickers and mission extracts. See [Manage Document Templates](../manage-document-templates/README.md). |
 | **Drop shipping** | A mission delivered directly from the supplier to the end customer, without returning to the agency. See [Drop Shipping Missions](../8-6-missions/drop-shipping-missions.md). |
 | **eCMR** | The electronic consignment note, the digital equivalent of the paper CMR used in road transport. See [Accessing eCMR](../manage-document-templates/accessing-ecmr.md). |
+| **End visit before closing time** | A mission setting, set to Yes by default, that makes the planned visit finish before the customer closes. The optimization profile can override it for a run. See [Planning Constraint Enhancements](../simulation/planning-constraint-enhancements.md). |
 | **Gantt view** | A timeline view of the routes and their stops. See [Gantt View](../ganttview.md). |
 | **Geocoding** | The conversion of an address into map coordinates. See [Improve the Missions addresses geocoding](../8-6-missions/import-missions/improve-the-missions-addresses-geocoding.md). |
 | **JSON export** | A file that contains one or more mission configurations, which you can import into the same account or another account. See [Import and Export Mission Configurations as JSON](../8-6-missions/import-and-export-mission-configurations-as-json.md). |
@@ -66,6 +67,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Shuttle** | A transportation resource that moves goods between buildings. See [Shuttle Management](../case-studies/no-route/shuttle-management.md). |
 | **Shuttle mission** | A mission that travels on a route only to be transferred to another agency, and that isn’t delivered on that route. See [Shuttle Mission Management](../8-6-missions-1/shuttle-mission-management.md). |
 | **Simulation** | The result of a route optimization, which you review and adjust before validating the routes. See [Simulation](../simulation/simulation.md). |
+| **Start at first visit** | A resource or team option that starts the route at the first visit instead of the start address. See [Planning Constraint Enhancements](../simulation/planning-constraint-enhancements.md). |
 | **Status** | The stage of a mission in its lifecycle, such as Created, Loaded or Delivered. See [Customizing Status Labels](../8-6-missions/customizing-status-labels.md). |
 | **Study** | A set of zones and sectors used to organize delivery territories. See [Manage Studies & Zones](../manage-studies-and-zones/README.md). |
 | **Sub-status** | A detailed status that describes the progress or the result of a mission. See [Manage Substatus](../manage-substatus/README.md). |

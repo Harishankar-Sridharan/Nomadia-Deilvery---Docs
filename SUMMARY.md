@@ -77,6 +77,7 @@
   * [Manage deliveries](simulation/simulation-deliveries.md)
     * [Optimize deliveries](simulation/simulation-deliveries-optimize.md)
       * [Configure the optimization settings](simulation/simulation-optimization-settings.md)
+      * [Planning Constraint Enhancements](simulation/planning-constraint-enhancements.md)
     * [Order a single route](simulation/simulation-deliveries-single-route-ordering.md)
     * [Assign deliveries to a route](simulation/simulation-deliveries-assign.md)
     * [Unassign deliveries](simulation/simulation-deliveries-unassign.md)

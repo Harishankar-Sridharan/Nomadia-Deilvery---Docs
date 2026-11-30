@@ -238,6 +238,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
 | [Parent to Child Inheritance](../parenttochildinheritance/parenttochildinheritance.md) | Manage Container Types | The Parent to Child Inheritance feature automatically synchronizes settings from a parent container to its child containers. |
+| [Planning Constraint Enhancements](../simulation/planning-constraint-enhancements.md) | Simulation | Start routes at the first visit, end visits before closing time, and plan opening hours and slots that cross midnight. |
 | [Pre-filters](../8-6-missions/understanding-the-missions-page/pre-filters/README.md) | Missions | The pre-filters on the Missions page are dynamic sections that provide you with detailed and contextual information based on your current selection or interaction. |
 | [Prioritizing a mission](../8-6-missions/prioritizing-a-mission.md) | Missions | Prioritization allows users to set the urgency of a mission to ensure it is handled according to specific timelines or customer commitments. |
 | [Pudo configuration](../case-studies/pudo-configuration/README.md) | Case Studies | PUDO (Pickup and Drop-off Points) allows drivers to leave packages at secure locations when customers are unavailable. |
