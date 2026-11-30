@@ -48,3 +48,4 @@ The November 2026 patch adds the following features.
 | No. | Section | Navigation |
 | --- | ------- | ---------- |
 | 1   | Routes  | [Routes > Route Custom Fields](../8-6-missions-1/route-custom-fields.md) |
+| 2   | Routes  | [Routes > Unified Multi-Day Route View](../8-6-missions-1/unified-multi-day-route-view.md) |

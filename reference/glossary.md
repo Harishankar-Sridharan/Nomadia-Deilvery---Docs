@@ -46,6 +46,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Mission configuration** | The layout and rules of the mission creation and mission edition forms. You can clone a configuration, or export and import it as a JSON file. See [Mission Creation Configuration](../8-6-missions/mission-creation-configuration.md), [Clone a Mission Configuration](../8-6-missions/clone-a-mission-configuration.md) and [Import and Export Mission Configurations as JSON](../8-6-missions/import-and-export-mission-configurations-as-json.md). |
 | **Mission log** | The complete history of the activities performed on a mission. See [Mission Logs](../8-6-missions/mission-logs.md). |
 | **Mission type** | The kind of mission, such as delivery, pickup, visit or drop shipping. See [Visit – A New Mission Type](../8-6-missions/visit-a-new-mission-type.md). |
+| **Multi-day route** | A route that spans several days, with overnight rest periods between the days. The Gantt view can show it as one continuous row. See [Unified Multi-Day Route View](../8-6-missions-1/unified-multi-day-route-view.md). |
 | **Multi-leg mission** | A mission tracked across several hubs and agencies, from first-mile pickup to last-mile delivery. See [Multi Leg Missions](../case-studies/multi-leg-missions.md). |
 | **No Route mode** | A way of working focused on mission management and traceability, without route optimization. See [No Route Mode](../case-studies/no-route/README.md). |
 | **Nomadbot** | The virtual assistant of Nomadia Delivery. See [Nomadbot](../chatbot.md). |
