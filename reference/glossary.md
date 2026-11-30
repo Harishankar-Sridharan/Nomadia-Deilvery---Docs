@@ -64,6 +64,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Route custom field** | A field that you add to routes to collect route-level data, such as the license plate or the odometer readings, filled in by deliverers in the mobile app. See [Route Custom Fields](../8-6-missions-1/route-custom-fields.md). |
 | **Sectorization** | The automatic creation of balanced delivery sectors. See [Create Postal Zones by Territory Management (Sectorization)](../manage-studies-and-zones/create-postal-zones-by-territory-management-sectorization.md). |
 | **Shuttle** | A transportation resource that moves goods between buildings. See [Shuttle Management](../case-studies/no-route/shuttle-management.md). |
+| **Shuttle mission** | A mission that travels on a route only to be transferred to another agency, and that isn’t delivered on that route. See [Shuttle Mission Management](../8-6-missions-1/shuttle-mission-management.md). |
 | **Simulation** | The result of a route optimization, which you review and adjust before validating the routes. See [Simulation](../simulation/simulation.md). |
 | **Status** | The stage of a mission in its lifecycle, such as Created, Loaded or Delivered. See [Customizing Status Labels](../8-6-missions/customizing-status-labels.md). |
 | **Study** | A set of zones and sectors used to organize delivery territories. See [Manage Studies & Zones](../manage-studies-and-zones/README.md). |

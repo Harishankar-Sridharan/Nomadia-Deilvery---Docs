@@ -70,6 +70,7 @@
   * [Table view](tableview.md)
   * [Gantt View](ganttview.md)
   * [Unified Multi-Day Route View](8-6-missions-1/unified-multi-day-route-view.md)
+  * [Shuttle Mission Management](8-6-missions-1/shuttle-mission-management.md)
   * [Route Editor](routeeditor.md)
   * [Route Custom Fields](8-6-missions-1/route-custom-fields.md)
 * [Simulation](simulation/simulation.md)

@@ -281,6 +281,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Set missions display (prefilter)](../8-6-missions/understanding-the-missions-page/pre-filters/set-missions-display-prefilter.md) | Missions | Set the missions display by choosing prefilter options on the Missions page. |
 | [Shift-Click Range Selection](../8-6-missions/understanding-the-missions-page/shift-click-range-selection.md) | Missions | Shift-click range selection lets you select a block of consecutive rows in a table with two clicks. |
 | [Shuttle Management](../case-studies/no-route/shuttle-management.md) | Case Studies | Shuttle management allows you to organize and name your transportation fleet resources. |
+| [Shuttle Mission Management](../8-6-missions-1/shuttle-mission-management.md) | Routes | Flag missions that only travel on a route to be transferred to another agency, and follow them to the automatic agency transfer. |
 | [Simulation](../simulation/simulation.md) | Simulation | The Simulation module shows the result of a route optimization so that you can review, adjust and validate the routes before your deliverers use them. |
 | [SMS](../manage-notifications/sms.md) | Manage Notifications | Enable the outgoing SMS service so that Nomadia Delivery can send SMS notifications to customers. |
 | [Study Creation with Primary Zone](../case-studies/study-creation-with-primary-zone.md) | Case Studies | Manage delivery territories effectively during peak seasons and fluctuating volumes. |
