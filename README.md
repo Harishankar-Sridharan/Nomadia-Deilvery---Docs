@@ -128,6 +128,7 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | See overnight routes as one row in the Gantt view | [Unified Multi-Day Route View](8-6-missions-1/unified-multi-day-route-view.md) |
 | Transfer missions between agencies on a route | [Shuttle Mission Management](8-6-missions-1/shuttle-mission-management.md) |
 | Plan night tours and real driver start points | [Planning Constraint Enhancements](simulation/planning-constraint-enhancements.md) |
+| Start routes from a forward depot close to the delivery area | [Reloads and Forward Depot](manage-vehicle-fleets/reloads-and-forward-depot.md) |
 | See what is new | [Fall Release 2026](fall-release-2026/fall-release-2026.md) |
 | Find a topic by name | [Find a Topic (A–Z)](reference/find-a-topic.md) |
 | Understand a word | [Glossary](reference/glossary.md) |
