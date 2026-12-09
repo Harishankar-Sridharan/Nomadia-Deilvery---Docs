@@ -144,6 +144,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
 | [Gantt View](../ganttview.md) | Routes | The Gantt view displays complete route information within Nomadia Delivery. |
+| [Geofence Distance Check and Hourly Congestion](../geofence-distance-check-and-hourly-congestion.md) | Alert Management | Send an alert when a delivery is validated too far from its address, and use speeds that change with the time of day. |
 | [Group existing missions in one container](../manage-container-types/group-existing-missions-in-one-container.md) | Manage Container Types | Group missions that already exist under a new or existing parent container. |
 | [Group missions while creation](../manage-container-types/group-missions-in-one-container.md) | Manage Container Types | This feature allows multiple missions to be grouped into a single parent container, such as a pallet, box, or cardboard container. |
 | [Group notifications for container missions](../groupnotificationsforthecontainermissions/groupnotificationsforthecontainermissions.md) | Manage Container Types | Group notifications for container missions aggregate alerts for several missions simultaneously. |

@@ -41,6 +41,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Forward depot** | A depot close to the delivery area, where goods wait for the driver so that the route starts next to the first stop. See [Reloads and Forward Depot](../manage-vehicle-fleets/reloads-and-forward-depot.md). |
 | **Gantt view** | A timeline view of the routes and their stops. See [Gantt View](../ganttview.md). |
 | **Geocoding** | The conversion of an address into map coordinates. See [Improve the Missions addresses geocoding](../8-6-missions/import-missions/improve-the-missions-addresses-geocoding.md). |
+| **Geofence distance check** | A check of the distance between the position of the driver when they validate a delivery and the delivery address. See [Geofence Distance Check and Hourly Congestion](../geofence-distance-check-and-hourly-congestion.md). |
 | **JSON export** | A file that contains one or more mission configurations, which you can import into the same account or another account. See [Import and Export Mission Configurations as JSON](../8-6-missions/import-and-export-mission-configurations-as-json.md). |
 | **KPI** | A key performance indicator shown on the home page. See [Configure the Display of my KPI](../readme-1/configure-the-display-of-my-kpi.md). |
 | **Loading sheet** | The document that lists what to load in the vehicle for a route. It can show each article’s planned quantity per mission and its total for the route. See [Article Aggregation in Loading Sheets](../manage-document-templates/article-aggregation-in-loading-sheets.md). |
@@ -69,6 +70,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Shuttle** | A transportation resource that moves goods between buildings. See [Shuttle Management](../case-studies/no-route/shuttle-management.md). |
 | **Shuttle mission** | A mission that travels on a route only to be transferred to another agency, and that isn’t delivered on that route. See [Shuttle Mission Management](../8-6-missions-1/shuttle-mission-management.md). |
 | **Simulation** | The result of a route optimization, which you review and adjust before validating the routes. See [Simulation](../simulation/simulation.md). |
+| **Speed pattern** | The time frames of a day with the speed profile that each time frame uses, for variable speeds according to the time. See [Geofence Distance Check and Hourly Congestion](../geofence-distance-check-and-hourly-congestion.md). |
 | **Start at first visit** | A resource or team option that starts the route at the first visit instead of the start address. See [Planning Constraint Enhancements](../simulation/planning-constraint-enhancements.md). |
 | **Status** | The stage of a mission in its lifecycle, such as Created, Loaded or Delivered. See [Customizing Status Labels](../8-6-missions/customizing-status-labels.md). |
 | **Study** | A set of zones and sectors used to organize delivery territories. See [Manage Studies & Zones](../manage-studies-and-zones/README.md). |

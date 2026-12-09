@@ -52,3 +52,4 @@ The November 2026 patch adds the following features.
 | 3   | Routes  | [Routes > Shuttle Mission Management](../8-6-missions-1/shuttle-mission-management.md) |
 | 4   | Simulation | [Simulation > Manage deliveries > Optimize deliveries > Planning Constraint Enhancements](../simulation/planning-constraint-enhancements.md) |
 | 5   | Manage Vehicle Fleets | [Manage Vehicle Fleets > Reloads and Forward Depot](../manage-vehicle-fleets/reloads-and-forward-depot.md) |
+| 6   | Alert Management | [Geofence Distance Check and Hourly Congestion](../geofence-distance-check-and-hourly-congestion.md) |
