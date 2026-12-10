@@ -124,6 +124,7 @@ The platform supports management of up to 500,000 Missions, with powerful filter
 | Jump to a higher level of the Configuration tab | [Configuration Breadcrumb Navigation](configuration-breadcrumb-navigation.md) |
 | Give contractors access to a set of addresses | [Address List Groups for Contractors](9-7-contractors/address-list-groups-for-contractors.md) |
 | Show article totals on loading sheets | [Article Aggregation in Loading Sheets](manage-document-templates/article-aggregation-in-loading-sheets.md) |
+| Check which mission types each document includes | [Document Support by Mission Type](manage-document-templates/document-support-by-mission-type.md) |
 | Collect route data such as the license plate | [Route Custom Fields](8-6-missions-1/route-custom-fields.md) |
 | See overnight routes as one row in the Gantt view | [Unified Multi-Day Route View](8-6-missions-1/unified-multi-day-route-view.md) |
 | Transfer missions between agencies on a route | [Shuttle Mission Management](8-6-missions-1/shuttle-mission-management.md) |
