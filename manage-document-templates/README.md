@@ -14,6 +14,20 @@ The Manage Document Templates feature allows administrators and back-office user
 
 <table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">Templates</td><td valign="top">Associated Variables</td></tr><tr><td valign="top">Route sheet</td><td valign="top">Mission, Route</td></tr><tr><td valign="top">Loading sheet</td><td valign="top">Mission, Route</td></tr><tr><td valign="top">Mission sheet</td><td valign="top">Mission</td></tr><tr><td valign="top">Sticker sheet</td><td valign="top">Mission</td></tr><tr><td valign="top">Consignment notes</td><td valign="top">Mission, Agency, Contractor, Company, Vehicle, Delivery Man, Custom Data, Documents, Status Changes</td></tr><tr><td valign="top">Visit Report</td><td valign="top">Mission Open Order</td></tr><tr><td valign="top">Small Stickers Sheet</td><td valign="top">Mission</td></tr></tbody></table>
 
+## Supported mission types
+
+Not every document includes every mission type. For example, the loading sheet lists only the delivery missions of a route, and no consignment note (eCMR) is generated for visit missions.
+
+| Document | Delivery | Pickup | Chained pickup and delivery | Cross docking | Visit | Drop shipping |
+| --- | --- | --- | --- | --- | --- | --- |
+| Sticker labels | Yes | Yes | Yes | Yes | Yes | Yes |
+| Mission extract | Yes | Yes | Yes | Yes | Yes | Yes |
+| Route sheet | Yes | Yes | Not confirmed | Yes | Yes | Not confirmed |
+| Loading sheet | Yes | No | Not confirmed | No | No | Not confirmed |
+| Consignment note (eCMR) | Yes | Yes | Not confirmed | Yes | No | Not confirmed |
+
+Only **Sticker templates** have a **Mission Type** setting, which limits a template to some mission types. For the full matrix, including the visit report, the reception report and the pickup manifest, see [Document Support by Mission Type](document-support-by-mission-type.md).
+
 ## Download a document template
 
 1. Go to **Configuration**.
