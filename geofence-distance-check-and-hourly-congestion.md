@@ -119,4 +119,3 @@ The optimization uses or ignores the variable speeds, without changing the setti
 * [Alert Management](alertmanagement.md)
 * [Configure the optimization settings](simulation/simulation-optimization-settings.md)
 * [Manage Vehicle Fleets](manage-vehicle-fleets/README.md)
-* [Reloads and Forward Depot](manage-vehicle-fleets/reloads-and-forward-depot.md)

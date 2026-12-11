@@ -38,7 +38,6 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Drop shipping** | A mission delivered directly from the supplier to the end customer, without returning to the agency. See [Drop Shipping Missions](../8-6-missions/drop-shipping-missions.md). |
 | **eCMR** | The electronic consignment note, the digital equivalent of the paper CMR used in road transport. See [Accessing eCMR](../manage-document-templates/accessing-ecmr.md). |
 | **End visit before closing time** | A mission setting, set to Yes by default, that makes the planned visit finish before the customer closes. The optimization profile can override it for a run. See [Planning Constraint Enhancements](../simulation/planning-constraint-enhancements.md). |
-| **Forward depot** | A depot close to the delivery area, where goods wait for the driver so that the route starts next to the first stop. See [Reloads and Forward Depot](../manage-vehicle-fleets/reloads-and-forward-depot.md). |
 | **Gantt view** | A timeline view of the routes and their stops. See [Gantt View](../ganttview.md). |
 | **Geocoding** | The conversion of an address into map coordinates. See [Improve the Missions addresses geocoding](../8-6-missions/import-missions/improve-the-missions-addresses-geocoding.md). |
 | **Geofence distance check** | A check of the distance between the position of the driver when they validate a delivery and the delivery address. See [Geofence Distance Check and Hourly Congestion](../geofence-distance-check-and-hourly-congestion.md). |
@@ -61,7 +60,6 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **PUDO** | A pickup and drop-off point where parcels can be left when the customer is unavailable. See [Pudo configuration](../case-studies/pudo-configuration/README.md). |
 | **Range selection** | The selection of a block of consecutive rows in a table with a click and a Shift-click. See [Shift-Click Range Selection](../8-6-missions/understanding-the-missions-page/shift-click-range-selection.md). |
 | **Reception** | The check of the containers received from the field. See [Reception Management](../receptionmanagement/receptionmanagement.md). |
-| **Reload/unload** | A vehicle setting that allows or forbids the vehicle to reload at the depot during a route. See [Reloads and Forward Depot](../manage-vehicle-fleets/reloads-and-forward-depot.md). |
 | **Return to contractor** | The creation of return missions for the parcels that could not be delivered. See [Return to Contractor](../return-to-contractor.md). |
 | **Reverse logistics** | The flow of goods back from the customer. See [Reverse Logistics](../case-studies/reverse-logistics.md). |
 | **Route** | The ordered list of stops that a deliverer carries out with a vehicle. See [Routes](../8-6-missions-1/README.md). |
